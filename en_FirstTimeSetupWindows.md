@@ -61,4 +61,5 @@ move /Y Downloads\PortableGit Desktop\zenbuHQ\zenbuPortable\apps\win\amd64\
 - Double-click `VSCode.lnk` or `zenbuConsole.lnk` to open door of `zenbuPortable` world
 
 ## That's all.
+- After this work, you may copy `zenbuPortable` folder to any place or devices and use everywhere evenif FAT32.
 - If you want to use `zenbuPortable` on 32 bit Windows, you may download 32 bit version of these applications and put into `apps/win/32` slot.
