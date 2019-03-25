@@ -1,0 +1,1 @@
+Copyright (C) 2019 jtLab, Hokkaido Information University
