@@ -1,9 +1,9 @@
 # First-Time Setup with Windows
-Step-by-step instruction of first-time setup with Windows 10(64bit) on %USERPROFILE%\Desktop
+Step-by-step instruction of first-time setup with **Windows 10(64bit)** into `%USERPROFILE%\Desktop`
 
 If you already installed these portable applications, you may copy its folder to apps slot simply.
 
-CAUTION: You must operate these step on NTFS filesystem.
+**CAUTION: You must operate these step on NTFS filesystem.**
 
 ## Install `Git for Windows Portable`
 - Download latest [64-bit Git for Windows Portable](https://github.com/git-for-windows/git/releases/download/v2.21.0.windows.1/PortableGit-2.21.0-64-bit.7z.exe) from [Git](https://git-scm.com/) site
@@ -50,7 +50,7 @@ move /Y Downloads\PortableGit Desktop\zenbuHQ\zenbuPortable\apps\win\amd64\
 - Run `pacman -Syuu` command again and proceed installation
 - I guess you should do `pacman -S base-devel msys2-devel` in this time
 
-CAUTION: Don't `pacman` on FAT filesystem variants.
+**CAUTION: Don't `pacman` on FAT filesystem variants.**
 
 ## Install .zip version of `Visual Studio Code`
 - Download latest `Windows .zip 64 bit` from [Alt Downloads](https://code.visualstudio.com/#alt-downloads) of [Visual Studio Code](https://code.visualstudio.com/) site
