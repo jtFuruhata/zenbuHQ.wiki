@@ -13,8 +13,8 @@ If you already installed these portable applications, you may copy its folder to
     - Make sure that `path/to/zenbuHQ` is on NTFS
 
 ### Git clone `zenbuHQ`
-- Hit `Windows`+`R` key, type `cmd` and hit `Enter` key to open `Command Prompt`
-- Run `Downloads\PortableGit\bin\bash` command to start `Git-Bash` prompt
+- Open `Command Prompt`; hit `Windows`+`R` key, type `cmd` and hit `Enter` key
+- Enter `Downloads\PortableGit\bin\bash` command to start `Git-Bash` prompt
 - Enter these commands on `Git-Bash` prompt:
 
 ```
