@@ -6,7 +6,7 @@ Step-by-step instruction of first-time setup with **macOS** into `~\Desktop`
 ## Install `Git for the Mac platform`
 - Download latest [Git for the Mac platform](https://sourceforge.net/projects/git-osx-installer/files/git-2.21.0-intel-universal-mavericks.dmg/download?use_mirror=autoselect) from [Git](https://git-scm.com/) site
 - Open this `.dmg` file
-- Click `.pkg` file **with hold `Ctrl`key**, select `open`, click `open`
+- Click `.pkg` file **with hold `control`key**, select `open`, click `open`
 - Install by default settings
 
 ### Git clone `zenbuHQ`
