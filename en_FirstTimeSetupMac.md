@@ -10,7 +10,7 @@ Step-by-step instruction of first-time setup with **macOS** into `~\Desktop`
 - Install by default settings
 
 ### Git clone `zenbuHQ`
-If you already installed `zenbuHQ` on Windows, skip to [next step](#move-git-for-the-mac-platform)
+If you already installed `zenbuHQ` on Windows, skip to [next step](#move-git-for-the-mac-platform-to-apps-slot)
 
 - Open `Terminal.app` (ask Spotlight)
 - Enter these commands on `Terminal` prompt:
