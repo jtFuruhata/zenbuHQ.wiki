@@ -9,12 +9,15 @@ If you already installed these portable applications, you may copy its folder to
 - Download latest [64-bit Git for Windows Portable](https://github.com/git-for-windows/git/releases/download/v2.21.0.windows.1/PortableGit-2.21.0-64-bit.7z.exe) from [Git](https://git-scm.com/) site
 - Execute this `.7z.exe` file
 - Input to textbox: `C:\Users\<your_user_name>\Downloads\PortableGit`(just default value) and click `OK`
-    - If you already installed `zenbuHQ` on macOS, input to textbox: `path\to\zenbuHQ\apps\win\amd64\PortableGit` to set apps slot and skip to [next step](#install-msys2)
-    - Make sure that `path/to/zenbuHQ` is on NTFS
 
 ### Git clone `zenbuHQ`
 - Open `Command Prompt`; hit `Windows`+`R` key, type `cmd` and hit `Enter` key
-- Enter `Downloads\PortableGit\bin\bash` command to start `Git-Bash` prompt
+- Enter this command to start `Git-Bash` prompt
+
+```
+Downloads\PortableGit\bin\bash
+```
+
 - Enter these commands on `Git-Bash` prompt:
 
 ```
@@ -63,3 +66,4 @@ move /Y Downloads\PortableGit Desktop\zenbuHQ\zenbuPortable\apps\win\amd64\
 ## That's all.
 - After this work, you may copy `zenbuPortable` folder to any place or devices and use everywhere evenif FAT32.
 - If you want to use `zenbuPortable` on 32 bit Windows, you may download 32 bit version of these applications and put into `apps/win/32` slot.
+- If you already have `zenbuPortable` on Mac, you may merge both `zenbuPortable/apps` slots by drag-and-drop simply.
