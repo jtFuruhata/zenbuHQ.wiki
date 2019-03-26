@@ -68,3 +68,4 @@ rm -rf "Visual Studio Code.app"
 
 ## That's all.
 - After this work, you may copy `zenbuPortable` folder to any place or devices and use everywhere evenif FAT32.
+- If you already have `zenbuPortable` on Windows, you may merge both `zenbuPortable/apps` slots by drag-and-drop simply.
