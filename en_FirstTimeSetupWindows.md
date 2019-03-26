@@ -12,7 +12,7 @@ If you already installed these portable applications, you may copy its folder to
 
 ### Git clone `zenbuHQ`
 - Open `Command Prompt`; hit `Windows`+`R` key, type `cmd` and hit `Enter` key
-- Enter this command to start `Git-Bash` prompt
+- Enter this command on `Command Prompt` to start `Git-Bash` prompt
 
 ```
 Downloads\PortableGit\bin\bash
